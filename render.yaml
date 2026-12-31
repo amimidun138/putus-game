@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: putus-game
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /sehat
