@@ -45,5 +45,9 @@
       dial();
     });
   }
+  // Tanda "masih buka" tiap 20 detik buat halaman /statistik. Id-nya acak dan tidak terkait nama.
+  const tab = key.slice(0, 16).split('').reverse().join('');
+  const hello = () => { if (!document.hidden) fetch('/halo?' + tab, { cache: 'no-store' }).catch(() => {}); };
+  hello(); setInterval(hello, 20000); document.addEventListener('visibilitychange', hello);
   window.putusNet = { join };
 })();

@@ -39,3 +39,4 @@ Buka http://localhost:3000 di dua tab buat ngetes tanding.
 - Jalanin satu server aja. Room disimpan di memori, jadi dua server nggak bisa saling lihat.
 - Skor dihitung di HP masing-masing pemain. Aman buat main sama temen, tapi orang yang ngerti kode bisa curang. Jangan dipakai buat lomba berhadiah.
 - Server nggak nyimpen data pemain. Rekor dan album ada di browser masing-masing.
+- Jumlah pemain bisa dilihat di `alamat-game-lo/statistik`. Isinya cuma angka total, dan balik ke nol kalau server restart atau tidur.
